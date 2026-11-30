@@ -11,12 +11,12 @@ export type Product = {
 }
 
 export const products: Product[] = [
-  { id: 'arvore-verde', name: 'Árvore de Natal Verde', category: 'trees', categoryName: 'Árvores', description: 'Clássica e cheia de presença para reunir a família.', price: 127.45, image: '/products/arvore-verde.webp', tone: 'pine' },
-  { id: 'arvore-nevada', name: 'Árvore Nevada', category: 'trees', categoryName: 'Árvores', description: 'Ramos nevados para uma decoração de inverno encantadora.', price: 142.45, image: '/products/arvore-nevada.webp', tone: 'snow' },
+  { id: 'arvore-verde', name: 'Árvore de Natal Verde', category: 'trees', categoryName: 'Árvores', description: 'Clássica e cheia de presença para reunir a família.', price: 127.45, image: '/products/arvore-verde-real.webp', tone: 'pine' },
+  { id: 'arvore-nevada', name: 'Árvore Nevada', category: 'trees', categoryName: 'Árvores', description: 'Ramos nevados para uma decoração de inverno encantadora.', price: 142.45, image: '/products/arvore-nevada-real.webp', tone: 'snow' },
   { id: 'mini-arvore', name: 'Mini Árvore de Mesa', category: 'trees', categoryName: 'Árvores', description: 'Um toque natalino para mesas, aparadores e escritórios.', price: 23.95, image: '/products/mini-arvore.webp', tone: 'pine' },
-  { id: 'guirlanda-pinhas', name: 'Guirlanda com Pinhas', category: 'wreaths', categoryName: 'Guirlandas', description: 'Folhagens, pinhas e um laço em clima de festa.', price: 37.45, image: '/products/guirlanda-pinhas.webp', tone: 'cranberry' },
-  { id: 'guirlanda-frutas', name: 'Guirlanda de Frutas Vermelhas', category: 'wreaths', categoryName: 'Guirlandas', description: 'Um clássico colorido para dar boas-vindas ao Natal.', price: 32.45, image: '/products/guirlanda-frutas.webp', tone: 'cranberry' },
-  { id: 'guirlanda-eucalipto', name: 'Guirlanda de Eucalipto', category: 'wreaths', categoryName: 'Guirlandas', description: 'Verde delicado com acabamento elegante e natural.', price: 42.45, image: '/products/guirlanda-eucalipto.webp', tone: 'pine' },
+  { id: 'guirlanda-pinhas', name: 'Guirlanda com Pinhas', category: 'wreaths', categoryName: 'Guirlandas', description: 'Folhagens, pinhas e um laço em clima de festa.', price: 37.45, image: '/products/guirlanda-pinhas-real.webp', tone: 'cranberry' },
+  { id: 'guirlanda-frutas', name: 'Guirlanda de Frutas Vermelhas', category: 'wreaths', categoryName: 'Guirlandas', description: 'Um clássico colorido para dar boas-vindas ao Natal.', price: 32.45, image: '/products/guirlanda-frutas-real.webp', tone: 'cranberry' },
+  { id: 'guirlanda-eucalipto', name: 'Guirlanda de Eucalipto', category: 'wreaths', categoryName: 'Guirlandas', description: 'Verde delicado com acabamento elegante e natural.', price: 42.45, image: '/products/guirlanda-eucalipto-real.webp', tone: 'pine' },
   { id: 'guirlanda-lacos', name: 'Guirlanda de Laços', category: 'wreaths', categoryName: 'Guirlandas', description: 'Laços festivos em uma composição cheia de charme.', price: 34.95, image: '/products/guirlanda-lacos.webp', tone: 'cranberry' },
   { id: 'bolas-douradas', name: 'Bolas Douradas — Conjunto', category: 'ornaments', categoryName: 'Enfeites', description: 'Acabamentos variados para iluminar a árvore.', price: 9.95, image: '/products/bolas-douradas.webp', tone: 'gold' },
   { id: 'bolas-vermelhas', name: 'Bolas Vermelhas — Conjunto', category: 'ornaments', categoryName: 'Enfeites', description: 'Tons de vermelho para uma decoração tradicional.', price: 9.95, image: '/products/bolas-vermelhas.webp', tone: 'cranberry' },

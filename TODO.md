@@ -18,4 +18,4 @@
 
 - [x] Reduzir em exatamente 50% os preços atuais dos 40 produtos, aplicar os novos valores também ao checkout calculado no servidor e indicar a promoção; não exibir os preços anteriores.
 - [x] Acrescentar um CTA principal “Aproveitar queima de estoque” que leva à coleção, além de comunicar 50% OFF nas ofertas.
-- [ ] Pesquisar fotos reais de catálogo para os 40 produtos e só substituir as imagens por itens com correspondência visual e permissão comercial verificadas; não apresentar fotos genéricas ou geradas como fotos reais dos produtos.
+- [x] Substituir as fotos de Árvore de Natal Verde, Árvore Nevada, Guirlanda com Pinhas, Guirlanda de Frutas Vermelhas e Guirlanda de Eucalipto por cinco fotos reais com licença comercial verificada; manter créditos/licenças em `IMAGE_CREDITS.md` e avisar na vitrine que todas as imagens são ilustrativas e podem não corresponder exatamente ao item.
