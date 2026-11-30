@@ -242,7 +242,7 @@ function App() {
     <div className="site-shell">
       <div className="announcement-bar">
         <span className="announcement-star"><Star size={12} fill="currentColor" /></span>
-        <span>Black Friday de Natal · preços especiais de queima de estoque</span>
+        <span>Queima de estoque · 50% OFF em toda a coleção</span>
         <span className="announcement-star"><Star size={12} fill="currentColor" /></span>
       </div>
 
@@ -290,9 +290,10 @@ function App() {
           <div className="hero-copy">
             <div className="eyebrow"><span className="eyebrow-line" /> A temporada mais especial do ano <span className="eyebrow-line" /></div>
             <h1>Seu Natal mais lindo<br /><em>começa por aqui.</em></h1>
-            <p>Decorações, luzes e presentes escolhidos para deixar a casa pronta para celebrar — com preços Black Friday na queima de estoque.</p>
+            <p>Queima de estoque: 50% de desconto em toda a coleção. Decorações, luzes e presentes para montar um Natal especial por menos.</p>
             <div className="hero-actions">
-              <span className="hero-note"><Sparkles size={15} /> Preços especiais em toda a coleção</span>
+              <a className="button button-gold sale-cta" href="#colecao">Aproveitar queima de estoque <ArrowRight size={15} /></a>
+              <span className="hero-note"><Sparkles size={15} /> 50% de desconto em toda a coleção</span>
             </div>
             <div className="hero-ornament ornament-a"><Star size={19} /></div>
             <div className="hero-ornament ornament-b"><Sparkles size={21} /></div>
@@ -327,10 +328,10 @@ function App() {
 
         <section className="collection-section section-wrap" id="colecao">
           <div className="section-heading collection-heading">
-            <div><span className="eyebrow small-eyebrow">Black Friday · Queima de estoque</span><h2>Decoração de <em>Natal</em></h2></div>
+            <div><span className="eyebrow small-eyebrow">50% OFF · Queima de estoque</span><h2>Decoração de <em>Natal</em></h2></div>
             <div className="collection-tools"><span>{visibleProducts.length} produtos</span><button className="text-link" onClick={() => { setActiveCategory('all'); setQuery('') }}>Ver tudo <ArrowRight size={16} /></button></div>
           </div>
-          <div className="demo-notice"><Sparkles size={15} /><span>Preços especiais de Black Friday e queima de estoque em toda a coleção · Frete grátis a partir de R$ 150,00; abaixo desse valor, taxa fixa de R$ 14,90.</span></div>
+          <div className="demo-notice"><Sparkles size={15} /><span>50% OFF em toda a coleção na queima de estoque · Frete grátis a partir de R$ 150,00; abaixo desse valor, taxa fixa de R$ 14,90.</span></div>
           {visibleProducts.length > 0 ? (
             <div className="product-grid">
               {visibleProducts.map((product, index) => (
@@ -340,7 +341,7 @@ function App() {
                       <ProductPhoto product={product} />
                     </button>
                     <span className="product-label">{product.categoryName}</span>
-                    <span className="bf-product-tag">BLACK<br />FRIDAY</span>
+                    <span className="bf-product-tag">50%<br />OFF</span>
                     <button className={`favorite-button ${favorites.includes(product.id) ? 'is-favorite' : ''}`} aria-label={favorites.includes(product.id) ? `Remover ${product.name} dos favoritos` : `Adicionar ${product.name} aos favoritos`} aria-pressed={favorites.includes(product.id)} onClick={() => toggleFavorite(product.id)}>
                       <Heart size={17} fill={favorites.includes(product.id) ? 'currentColor' : 'none'} />
                     </button>
@@ -349,7 +350,7 @@ function App() {
                   <div className="product-info">
                     <div className="product-title-row"><h3><button className="product-name-trigger" type="button" onClick={() => setSelectedProduct(product)}>{product.name}</button></h3><span className="product-spark"><Star size={12} fill="currentColor" /></span></div>
                     <p>{product.description}</p>
-                    <div className="product-price-row"><span>Preço Black Friday</span><strong>{formatPrice(product.price)}</strong></div>
+                    <div className="product-price-row"><span>Preço de queima</span><div className="product-price-values"><strong>{formatPrice(product.price)}</strong><span className="price-discount">50% OFF</span></div></div>
                     <div className="product-footer"><span>Queima de estoque</span><button onClick={() => addToCart(product)}>Adicionar à sacola <ArrowRight size={14} /></button></div>
                   </div>
                 </article>
@@ -391,7 +392,7 @@ function App() {
                   <div><dt>Na embalagem</dt><dd>{productSpecs[selectedProduct.id]?.contents}</dd></div>
                 </dl>
               </div>
-              <div className="product-detail-price"><span>Preço Black Friday</span><strong>{formatPrice(selectedProduct.price)}</strong></div>
+              <div className="product-detail-price"><span>Preço de queima de estoque</span><div className="product-price-values"><strong>{formatPrice(selectedProduct.price)}</strong><span className="price-discount">50% OFF</span></div></div>
               <button className="button button-dark product-detail-add" type="button" onClick={() => { addToCart(selectedProduct); setSelectedProduct(null) }}>Adicionar à sacola <ArrowRight size={16} /></button>
             </div>
           </section>
