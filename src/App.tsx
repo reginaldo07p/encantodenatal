@@ -62,7 +62,7 @@ function BrandMark() {
 
 function ProductPhoto({ product, compact = false }: { product: Product; compact?: boolean }) {
   if (product.image) {
-    return <img className={compact ? 'product-photo compact-photo' : 'product-photo'} src={product.image} alt={`Imagem ilustrativa de ${product.name}`} loading="lazy" />
+    return <img className={compact ? 'product-photo compact-photo' : 'product-photo'} src={product.image} alt={product.name} loading="lazy" />
   }
   return (
     <div className={`photo-pending tone-${product.tone}`} aria-label={`Foto profissional de ${product.name} em preparação`}>
@@ -331,7 +331,7 @@ function App() {
             <div><span className="eyebrow small-eyebrow">50% OFF · Queima de estoque</span><h2>Decoração de <em>Natal</em></h2></div>
             <div className="collection-tools"><span>{visibleProducts.length} produtos</span><button className="text-link" onClick={() => { setActiveCategory('all'); setQuery('') }}>Ver tudo <ArrowRight size={16} /></button></div>
           </div>
-          <div className="demo-notice"><Sparkles size={15} /><span>50% OFF em toda a coleção na queima de estoque · Fotos ilustrativas, que podem não corresponder exatamente ao item vendido. Frete grátis a partir de R$ 150,00; abaixo desse valor, taxa fixa de R$ 14,90.</span></div>
+          <div className="demo-notice"><Sparkles size={15} /><span>50% OFF em toda a coleção na queima de estoque · Frete grátis a partir de R$ 150,00; abaixo desse valor, taxa fixa de R$ 14,90.</span></div>
           {visibleProducts.length > 0 ? (
             <div className="product-grid">
               {visibleProducts.map((product, index) => (
@@ -340,7 +340,6 @@ function App() {
                     <button className="product-photo-trigger" type="button" onClick={() => setSelectedProduct(product)} aria-label={`Ver detalhes de ${product.name}`}>
                       <ProductPhoto product={product} />
                     </button>
-                    <span className="illustrative-tag">Imagem ilustrativa</span>
                     <span className="product-label">{product.categoryName}</span>
                     <span className="bf-product-tag">50%<br />OFF</span>
                     <button className={`favorite-button ${favorites.includes(product.id) ? 'is-favorite' : ''}`} aria-label={favorites.includes(product.id) ? `Remover ${product.name} dos favoritos` : `Adicionar ${product.name} aos favoritos`} aria-pressed={favorites.includes(product.id)} onClick={() => toggleFavorite(product.id)}>
@@ -379,7 +378,7 @@ function App() {
         <div className="product-detail-backdrop" onClick={(event) => { if (event.target === event.currentTarget) setSelectedProduct(null) }}>
           <section className="product-detail-dialog" role="dialog" aria-modal="true" aria-labelledby="product-detail-title">
             <button className="icon-button product-detail-close" type="button" onClick={() => setSelectedProduct(null)} aria-label="Fechar detalhes"><X size={20} /></button>
-            <div className={`product-detail-photo tone-${selectedProduct.tone}`}><ProductPhoto product={selectedProduct} /><span className="illustrative-tag">Imagem ilustrativa</span></div>
+            <div className={`product-detail-photo tone-${selectedProduct.tone}`}><ProductPhoto product={selectedProduct} /></div>
             <div className="product-detail-copy">
               <span className="eyebrow small-eyebrow">{selectedProduct.categoryName}</span>
               <h2 id="product-detail-title">{selectedProduct.name}</h2>
